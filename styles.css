@@ -13,6 +13,7 @@ body, html {
 :root {
     /* Background */
     --primary-bg-color: #060606;
+    --bg-fill-color: rgb(231, 231, 231);
 
     /* colors */
     --primary-text-color: #f8f8f8;
@@ -63,12 +64,15 @@ section .infos{
     border: 1px solid var(--primary-border-color);
     flex-grow: 1;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(30px, 1fr));
-    grid-template-rows: repeat(auto-fill, minmax(30px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(80px, 1fr));
 }
 
 .block {
     border: 1px solid var(--primary-border-color);
-    width: 30px;
-    height: 30px;
+}
+
+
+.fill{
+    background-color: var(--bg-fill-color);
 }
