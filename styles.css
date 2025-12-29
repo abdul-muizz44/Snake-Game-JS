@@ -13,11 +13,11 @@ body, html {
 :root {
     /* Background */
     --primary-bg-color: #060606;
-    --bg-fill-color: rgb(231, 231, 231);
+    --bg-fill-color: rgb(136, 184, 60);
 
     /* colors */
     --primary-text-color: #f8f8f8;
-    --primary-border-color: #333333;
+    --primary-border-color: #202020;
 
     /* spacing */
     --spacing-xsm: 4px;
@@ -61,15 +61,15 @@ section .infos{
 }
 
 .game-board{
-    border: 1px solid var(--primary-border-color);
     flex-grow: 1;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
-    grid-template-rows: repeat(auto-fill, minmax(80px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(30px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(30px, 1fr));
 }
 
 .block {
     border: 1px solid var(--primary-border-color);
+    border-radius: 50%;
 }
 
 

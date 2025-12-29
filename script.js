@@ -1,9 +1,9 @@
 const board = document.querySelector(".game-board");
-const blockHeight = 80;
-const blockWidth = 80;
+const blockHeight = 30;
+const blockWidth = 30;
 
 const blocks = [];
-let direction = "left";
+let direction = "right";
 let intervalId = null;
 
 const col = Math.floor(board.clientWidth / blockWidth);
@@ -21,7 +21,7 @@ for (let i = 0; i < row; i++) {
     let block = document.createElement("div");
     block.classList.add("block");
     board.appendChild(block);
-    block.innerText = `${i}-${j}`;
+    // block.innerText = `${i}-${j}`;
     blocks[`${i}-${j}`] = block;
   }
 }
@@ -58,7 +58,7 @@ intervalId = setInterval(() => {
   snake.pop();
 
   rander();
-}, 500);
+}, 400);
 
 addEventListener("keydown", (event) => {
   if (event.key === "ArrowUp" && direction !== "down") direction = "up";
